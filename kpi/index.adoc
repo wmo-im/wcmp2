@@ -1,7 +1,7 @@
 :title: Key Performance Indicators for WMO Core Metadata Profile (Version 2) 
 :titletext: {title}
-:version: 2.3.0-draft
-:date: 2026-02-13
+:version: 2.3.0
+:date: 2026-12-17
 :copyright: Copyright © 2024-2026 World Meteorological Organization (WMO)
 :doctype: book
 :encoding: utf-8
@@ -22,8 +22,8 @@
 |[big]*World Meteorological Organization*
 |Date: {docdate}
 |Version: {version}
-|Document status: DRAFT
-|Document location: https://wmo-im.github.io/wcmp2/kpi/wcmp2-kpi-DRAFT.html
+|Document status: APPROVED
+|Document location: https://wmo-im.github.io/wcmp2/kpi/wcmp2-kpi.html
 |Task Team on WIS Metadata (TT-WISMD)footnote:[https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-officers/infcom-management-group/standing-committee-information-management-and-technology-sc-imt/expert-team-metadata-0]
 |Expert Team on Metadata Standards (ET-Metadata)footnote:[https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-national-representatives/infcom-management-group/standing-committee-information-management-and-technology-sc-imt/et-metadata]
 |Standing Committee on Information Management and Technology (SC-IMT)footnote:[https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-officers/infcom-management-group/standing-committee-information-management-and-technology-sc-imt]
